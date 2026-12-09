@@ -25,7 +25,7 @@
 | **Telo** | Full-stack web app that lets customers get their body measurements from photos. | `Django` `React` `PostgreSQL` `Pytest` | [Code](https://github.com/Fikayomi31/Telo) · [Live](https://demo-link.com) |
 | **Linkly** | Full-stack URL shortener with custom aliases, QR code generation, click-tracking analytics, and automated unit tests. | `Flask` `React` `SQLite` `Pytest` | [Code](https://github.com/Fikayomi31/linkly) · [Live](https://demo-link.com) |
 | **Todo_app** | Asynchronous REST API for structured note management featuring token-based auth and strict schema validation. | `FastAPI` `SQLAlchemy 2.0` `Pydantic` | [Code](https://github.com/Fikayomi31/Todo_app) · [Docs](https://demo-link.com/docs) |
-| **BookStore API** | A RESTful API for managing a collection of books | `FastAPI` `Pydantic` `Asynchronous SQLAlchemy` | [Code][(https://github.com/username/repo)] . [Docs](https://demo-link.com/docs) |
+| **BookStore API** | A RESTful API for managing a collection of books | `FastAPI` `Pydantic` `Asynchronous SQLAlchemy` | [Code](https://github.com/Fikayomi31/BookStore_API) · [Docs](https://demo-link.com/docs) |
 
 
 ---

@@ -22,8 +22,8 @@
 
 | Project | Description & Engineering Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Project 1 Name]** | Full-stack URL shortener with custom aliases, QR code generation, click-tracking analytics, and automated unit tests. | `Flask` `React` `SQLite` `Pytest` | [Code](https://github.com/username/repo) · [Live](https://demo-link.com) |
-| **[Project 2 Name]** | Asynchronous REST API for structured note management featuring token-based auth and strict schema validation. | `FastAPI` `SQLAlchemy 2.0` `Pydantic` | [Code](https://github.com/username/repo) · [Docs](https://demo-link.com/docs) |
+| **[Linkly]** | Full-stack URL shortener with custom aliases, QR code generation, click-tracking analytics, and automated unit tests. | `Flask` `React` `SQLite` `Pytest` | [Code](https://github.com/Fikayomi31/linkly) · [Live](https://demo-link.com) |
+| **[Todo_app]** | Asynchronous REST API for structured note management featuring token-based auth and strict schema validation. | `FastAPI` `SQLAlchemy 2.0` `Pydantic` | [Code](https://github.com/Fikayomi31/Todo_app) · [Docs](https://demo-link.com/docs) |
 | **[Project 3 Name]** | Role-based web platform with custom user permissions, relational data modeling, and responsive UI. | `Django` `PostgreSQL` `JavaScript` | [Code](https://github.com/username/repo) |
 
 ---

@@ -1,5 +1,5 @@
 
-# Hi, I'm [Fikayo Ogundijo] 👋
+# Hi, I'm Fikayo Ogundijo 👋
 
 **Full-Stack Software Engineer** specializing in Python backend systems (**FastAPI, Django, Flask**) and modern **React** web applications. I focus on building clean REST APIs, reliable database architectures, and end-to-end products with automated test coverage.
 
@@ -22,9 +22,11 @@
 
 | Project | Description & Engineering Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Linkly]** | Full-stack URL shortener with custom aliases, QR code generation, click-tracking analytics, and automated unit tests. | `Flask` `React` `SQLite` `Pytest` | [Code](https://github.com/Fikayomi31/linkly) · [Live](https://demo-link.com) |
-| **[Todo_app]** | Asynchronous REST API for structured note management featuring token-based auth and strict schema validation. | `FastAPI` `SQLAlchemy 2.0` `Pydantic` | [Code](https://github.com/Fikayomi31/Todo_app) · [Docs](https://demo-link.com/docs) |
-| **[Project 3 Name]** | Role-based web platform with custom user permissions, relational data modeling, and responsive UI. | `Django` `PostgreSQL` `JavaScript` | [Code](https://github.com/username/repo) |
+| **Telo** | Full-stack web app that lets customers get their body measurements from photos. | `Django` `React` `PostgreSQL` `Pytest` | [Code](https://github.com/Fikayomi31/Telo) · [Live](https://demo-link.com) |
+| **Linkly** | Full-stack URL shortener with custom aliases, QR code generation, click-tracking analytics, and automated unit tests. | `Flask` `React` `SQLite` `Pytest` | [Code](https://github.com/Fikayomi31/linkly) · [Live](https://demo-link.com) |
+| **Todo_app** | Asynchronous REST API for structured note management featuring token-based auth and strict schema validation. | `FastAPI` `SQLAlchemy 2.0` `Pydantic` | [Code](https://github.com/Fikayomi31/Todo_app) · [Docs](https://demo-link.com/docs) |
+| **BookStore API** | A RESTful API for managing a collection of books | `FastAPI` `Pydantic` `Asynchronous SQLAlchemy` | [Code][(https://github.com/username/repo)][Docs](https://demo-link.com/docs) |
+
 
 ---
 
@@ -37,4 +39,4 @@
 
 ### 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fikayomi31&show_icons=true&theme=transparent&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fikayomi31&show_icons=true&theme=transparent&hide_border=true&count_private=true)
